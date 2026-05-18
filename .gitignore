@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Vite build output
+dist/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Keep public/assets folder but ignore actual image files
+# (images will be added manually — remove these lines if you want to commit them)
+# public/assets/*.jpg
+# public/assets/*.png
+# public/assets/*.webp
