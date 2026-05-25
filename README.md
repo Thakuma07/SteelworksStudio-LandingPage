@@ -1,6 +1,9 @@
+
 # Steelworks Studio — Landing Page
 
 A cinematic landing page reveal animation for **Foundry & Form Industrial Design Consultancy**, built with [Vite](https://vitejs.dev/), [GSAP](https://gsap.com/), and [SplitType](https://github.com/lukePeavey/SplitType).
+
+<img width="1920" height="1080" alt="Screenshot 2026-05-25 152109" src="https://github.com/user-attachments/assets/d2dc5e22-0b9c-4f8d-81a0-77f55ad0093a" />
 
 ---
 
